@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-----HEAD----->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Naming the page-->
+    <title>Contact</title>
+    <!--External CSS link-->
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<!-----BODY----->
+<body>
+    <!-----NAVBAR SECTION----->
+    <!--Sandwich icon + title-->
+    <nav class = "sandwich-icon-area"> <!--Sandwich icon class for hover effect before click-->
+        <p onclick="openNav()">&#9776; <span>The disappearance of Bung Siriboon</span> </p>
+    </nav>
+
+    <!--The curtain dropdown menu-->
+    <div id="myNav" class="overlay"> <!--Overlay class -->
+        <p class="close-icon" onclick="closeNav()"> &times; </p>
+        <div class="overlay-content">
+            <a href="index.html">Home</a>
+            <a href="timeline.html">Disappearance timeline</a>
+            <a href="investigation.html">Investigation</a>
+            <a href="contact.html">Contact</a>
+            <a href="similar.html">Similar cases</a>
+        </div>
+    </div>
+
+    <!--DESKTOP AND TABLET NAVBAR-->
+
+        <!--Replace curtain navbar menu ONLY FOR TABLET AND DESKTOP-->
+        <nav class="desktop-navbar">
+            <span>The disappearance of Bung Siriboon</span>
+            <div class="desktop-nav-links">
+                <a href="index.html">Home</a>
+                <a href="timeline.html">Disappearance timeline</a>
+                <a href="investigation.html">Investigation</a>
+                <a href="contact.html">Contact</a>
+                <a href="similar.html">Similar cases</a>
+            </div>
+        </nav>
+
+
+    <!-----HEADER SECTION----->
+    <header class="vertical-center"> <!--Vertical center class to centralise-->
+        Contact
+    </header>
+
+    <!-----MAIN SECTION----->
+    <main class="horizontal-center">
+        <!--Who are crime stoppers-->
+        <div class="image-right-text-left">
+            <img src="Images/contact images/crime-stoppers-contact.png" alt="Crime Stoppers">
+            <div class="text-content">
+                <h1>Who are Crime Stoppers?</h1>
+                <p>Crime Stoppers Victoria is a community based, non-profit organisation that works closely with the public and law enforcement to help solve crimes and locate missing persons. They provide a safe, confidential way for people to share information that may assist police investigations.</p><br>
+                <p>In the case of Siriyakorn "Bung" Siriboon, Crime Stoppers has played a major role in collecting public tips and leads since her disappearance on June 2, 2011. Any new information, no matter how small, could help bring clarity or closure to this ongoing investigation.</p>
+            </div>
+        </div>
+        <!--How to contact crime stoppers-->
+        <div class="text-content">
+            <h2>How to contact Crime Stoppers</h2>
+            <p>If you have any information that could assist in the investigation into Bung Siriboon's disappearance, you are strongly encouraged to contact Crime Stoppers Victoria.</p><br>
+            <p>Whether it's something you saw, heard, or learned over time, the smallest detail could be valuable to investigators. Information that might seem minor or irrelevant to you could be the missing piece that helps connect critical evidence or leads.</p><br>
+            <p>You can submit details at any time, from anywhere in Australia or the globe, and you have the option to remain completely anonymous. There is no need to provide your name or contact information, and every report is treated seriously, regardless of when or how it was received.</p><br>
+            <p>There are several ways to safely and securely contact Crime Stoppers with information that could help this case:</p>
+        </div>
+        <!--Methods of contacting-->
+        <div class="image-left-text-right">
+            <div class="text-content">
+                <p><b>Online</b></p>
+                <ul>
+                    <li><p>Visit the Crime Stoppers Victoria website:</p></li>
+                    <p><a href="https://crimestoppersvic.com.au">https://www.crimestoppersvic.com.au</a></p>
+                    <li><p>Click on "Report Crime Information"</p></li>
+                    <li><p>Fill out the secure online form with as much detail as possible; even small details can be important.</p></li>
+                </ul>
+            </div><br>
+            <div class="text-content">
+                <p><b>By Phone</b></p>
+                <ul>
+                    <li><p>Call Crime Stoppers Victoria at 1800 333 000 (available 24/7).</p></li>
+                    <li><p>You do not have to give your name or any personal details.</p></li>
+                    <li><p>The information you provide will be forwarded directly to the police for investigation.</p></li>
+                </ul>
+            </div>
+        </div><br>
+        <!--Why your information matters-->
+        <div class="text-content">
+            <h2>Why your Information matters</h2>
+            <p>Even after many years, cold cases like Bung Siriboon's remain active. Investigators continually review evidence and re-asses leads, sometimes one piece of new information can make all the difference.</p><br>
+            <p>If you saw or heard something in Boronia, Victoria around June 2, 2011, or if you've since learned something relevant, please reach out through one of the methods above.</p>
+        </div><br>
+    </main>
+
+    <!-----FOOTER SECTION----->
+    <footer class="vertical-center"> <!--Vertical center class to centralise-->
+        <p>ITWD5.130 Website Development<br> Created by Zeki Young</p>
+    </footer>
+
+    <!-----REFERENCE JAVASCRIPT----->
+    <script src="javascript.js"></script>
+</body>
+</html>

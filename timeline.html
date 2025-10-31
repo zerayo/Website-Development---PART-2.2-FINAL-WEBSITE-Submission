@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-----HEAD----->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Naming the page-->
+    <title>Disappearance timeline</title>
+    <!--External CSS link-->
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<!-----BODY----->
+<body>
+    <!-----NAVBAR SECTION----->
+    <!--Sandwich icon + title-->
+    <nav class = "sandwich-icon-area"> <!--Sandwich icon class for hover effect before click-->
+        <p onclick="openNav()">&#9776; <span>The disappearance of Bung Siriboon</span> </p>
+    </nav>
+
+    <!--The curtain dropdown menu-->
+    <div id="myNav" class="overlay"> <!--Overlay class -->
+        <p class="close-icon" onclick="closeNav()"> &times; </p>
+        <div class="overlay-content">
+            <a href="index.html">Home</a>
+            <a href="timeline.html">Disappearance timeline</a>
+            <a href="investigation.html">Investigation</a>
+            <a href="contact.html">Contact</a>
+            <a href="similar.html">Similar cases</a>
+        </div>
+    </div>
+
+    <!--DESKTOP AND TABLET NAVBAR-->
+
+        <!--Replace curtain navbar menu ONLY FOR TABLET AND DESKTOP-->
+        <nav class="desktop-navbar">
+            <span>The disappearance of Bung Siriboon</span>
+            <div class="desktop-nav-links">
+                <a href="index.html">Home</a>
+                <a href="timeline.html">Disappearance timeline</a>
+                <a href="investigation.html">Investigation</a>
+                <a href="contact.html">Contact</a>
+                <a href="similar.html">Similar cases</a>
+            </div>
+        </nav>
+
+
+    <!-----HEADER SECTION----->
+    <header class="vertical-center"> <!--Vertical center class to centralise-->
+        Disappearance timeline
+    </header>
+
+    <!-----MAIN SECTION----->
+    <main class="horizontal-center">
+        <!--The morning of June 2 2011-->
+        <br><div class="text-content">
+            <h2 class="horizontal-center">The morning of June 2, 2011</h2>
+            <p>Each morning, Bung walked the short 10 minute route from her home on Elsie Street to Boronia Heights College. She usually met friends along the way, but on June 2nd, 2011, she set off alone.</p><br>
+            <p>At around 8:30am, Bung left her home on elsie street carrying her school bag. Her usual path took her east along Elsie Street towards Albert Avenue, where she would cross the road, turn right onto Harcourt Road, then take another left onto Moncoe Street, which lead directly to the school's back entrance.</p>
+        </div><br>
+        <!--Navigating Bung's path-->
+        <div>
+            <h2 class="horizontal-center">Navigating Bung's path</h2>
+            <iframe src="https://www.google.com/maps/embed/v1/directions?key=AIzaSyBC4frqyAi12BpxCr7amAwPQ3_ef_G2rWY&origin=55+Elsie+St,+Boronia+VIC+3155,+Australia&destination=-37.859132,145.298671&mode=walking" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div><br>
+        <!--Timeline of Events-->
+        <div>
+            <!--8:30am - Leaves home-->
+            <div class="horizontal-center">
+                <h2>Timeline of Events</h2>
+                <p><i>8:30am - Leaves home</i></p>
+                <p class="text-content">Bung says goodbye to her mother and begins her usual walk to school.</p>
+            </div><br>
+            <!--Shortly after 8:30am - Seen on Elsie Street-->
+            <div class="horizontal-center">
+                <p><i>Shortly after 8:30am - Seen on Elsie Street</i></p>
+                <p class="text-content">A neighbor spots Bung walking east along Elsie Street, wearing her school uniform and carrying her school backpack.</p>
+            </div>
+            <!--Around 8:40am - Possible sighting on Harcourt Road-->
+            <div class="horizontal-center">
+                <p><i>Around 8:40am - Possible sighting on Harcourt Road</i></p>
+                <p class="text-content">Another witness reported seeing a girl matching Bung's description roughly 130 meters from the school gate.</p>
+            <!--Morning - Bung does not arrive at school-->
+            <div class="horizontal-center">
+                <p><i>Morning - Bung does not arrive at school</i></p>
+                <p class="text-content">Her teachers and classmates later confirmed that Bung was never seen at Boronia Heights College that day.</p>
+            </div>
+            <!--4:00pm - Family realises she's missing-->
+            <div class="horizontal-center">
+                <p><i>4:00pm - Family realises she's missing</i></p>
+                <p class="text-content">Bung's mother Vanidda and stepfather Fred notice she hasn't returned home yet. A friend calls asking to speak with Bung and mentions that she wasn't at school all day.</p>
+            </div>
+            <!--4:20pm - Parents contact police-->
+            <div class="horizontal-center">
+                <p><i>4:20pm - Parents contact police</i></p>
+                <p class="text-content">After checking the school and searching neaby streets, they report Bung missing at the Boronia police station.</p>
+                <p class="text-content">Bung was never seen again after this morning.</p>
+            </div>
+        </div><br>
+    </main>
+
+    <!-----FOOTER SECTION----->
+    <footer class="vertical-center"> <!--Vertical center class to centralise-->
+        <p>ITWD5.130 Website Development<br> Created by Zeki Young</p>
+    </footer>
+
+    <!-----REFERENCE JAVASCRIPT----->
+    <script src="javascript.js"></script>
+</body>
+</html>
